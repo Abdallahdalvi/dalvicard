@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  dalvicard:
+    build: .
+    container_name: dalvicard_web
+    ports:
+      - "3000:80"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
